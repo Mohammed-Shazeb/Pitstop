@@ -1,5 +1,8 @@
 # PitStop
 
+**Live Demo:** https://pitstop-two-gilt.vercel.app  
+**Event:** Build Break (`buildbreak.sh`) · Convex + Anchor Browser
+
 AI browser agents scout three suppliers in parallel. Policy rules pause only the exception. A human takes the live browser wheel, then hands the same session back.
 
 ## Problem and solution

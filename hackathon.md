@@ -3,17 +3,17 @@
 - **Project:** PitStop
 - **Event:** Build Break
 - **What it does:** Dispatches browser agents to gather fictional supplier quotes, pauses for a human shipping decision, and prepares a verified purchase plan for review.
-- **Live app:** not deployed
-- **Repo:** none
-- **Frontend:** not deployed
-- **Convex deployment:** https://merry-ostrich-118.convex.cloud
+- **Live app:** https://pitstop-two-gilt.vercel.app
+- **Repo:** https://github.com/Mohammed-Shazeb/Pitstop.git
+- **Frontend:** Vercel
+- **Convex deployment:** https://impartial-greyhound-342.convex.cloud
 - **Components:** none
 - **Partner stack:** convex, anchorbrowser
 - **Convex features:** schema, tables, indexes, queries, mutations, actions, scheduled functions, HTTP actions, crons
 - **Auth:** none
 - **AI models:** Anchor managed browser-use agent
 - **Started:** 2026-12-23T16:40:25Z
-- **Last updated:** 2026-12-25T11:07:47Z
+- **Last updated:** 2026-12-25T18:52:40Z
 
 ## Partner evidence
 
@@ -40,3 +40,6 @@ The dashboard now talks to Convex when `demo.health` is available, and otherwise
 
 ### 2026-12-25 - closeout working tree
 Closeout verification passed locally: typecheck, Convex TypeScript, lint, 38 unit tests, 12 Playwright tests, production build, and 9 production-preview Playwright checks. The production preview completed Thursday Rescue at $198 with $112 / 36.1% savings, the $310 reject path, Strict CFO, Friday Flexible at $142, Auto-Pass with 0 pauses, judge utilities, and `/dev/handoff` as the dashboard. Mobile header overflow at 390×844 was fixed. `demo:health` is still missing on the current Convex deployment, so the preview stays on LOCAL FALLBACK until `npx convex dev` syncs. Live Anchor remains locked. No paid session, Git commit, public frontend, or production deploy was made.
+
+### 2026-12-25 - launch working tree
+Deployed Convex production functions to `impartial-greyhound-342` with `demo:health` healthy, `APP_ORIGIN` set to the Vercel production URL, and live flags kept off. Pushed the public GitHub repository and deployed the Vite frontend to Vercel at https://pitstop-two-gilt.vercel.app. Live checks showed CONVEX REALTIME, the $198 approval path, the $310 reject path, and production `/dev/handoff` as the dashboard. Anonymous unauthenticated HTTP check on https://pitstop-two-gilt.vercel.app returned `200` (no Vercel login wall). The seven live Anchor checks remain BLOCKED.

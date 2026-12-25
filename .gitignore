@@ -7,6 +7,7 @@ dist-ssr
 .env.*
 !.env.example
 .convex
+.vercel
 .progress.local.md
 .operator*
 baseline-screenshots
@@ -31,3 +32,5 @@ film-v2/
 **/.thumbnails
 **/out
 **/deliverables
+
+.env*

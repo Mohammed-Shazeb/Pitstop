@@ -1,0 +1,39 @@
+<template>
+  <style>
+    @font-face { font-family: "Instrument Sans"; src: url("assets/fonts/InstrumentSans.ttf"); }
+    @font-face { font-family: "Instrument Serif"; src: url("assets/fonts/InstrumentSerif-Regular.ttf"); }
+    @font-face { font-family: "IBM Plex Mono"; src: url("assets/fonts/IBMPlexMono-Medium.ttf"); }
+    #root { position: absolute; inset: 0; background: #F5F5F0; color: #141414; }
+    #s07-shot { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: contain; }
+    #s07-end { position: absolute; inset: 0; background: #F5F5F0; }
+    #s07-lockup { position: absolute; left: 360px; right: 360px; top: 300px; text-align: center; }
+    #s07-mark { font-family: "IBM Plex Mono", monospace; font-size: 28px; letter-spacing: 0.18em; }
+    #s07-name { font-family: "Instrument Serif", serif; font-size: 108px; margin-top: 12px; }
+    #s07-line { margin-top: 18px; font-size: 36px; }
+    #s07-cta { margin-top: 28px; font-size: 32px; color: #244BFF; }
+    #s07-built { margin-top: 18px; font-size: 28px; color: #656760; }
+    #s07-mode { position: absolute; right: 96px; top: 18px; font-family: "IBM Plex Mono", monospace; font-size: 28px; letter-spacing: 0.08em; background: #ECEDE7; border: 1px solid #DDDFD7; padding: 8px 12px; }
+  </style>
+  <div id="root" data-composition-id="s07" data-width="1920" data-height="1080">
+    <div id="s07-board" class="clip" data-start="0" data-duration="9.0" data-track-index="0" data-hold>
+      <img id="s07-shot" data-hold src="assets/ui/03-alert.png" alt="Full PitStop board with Take the wheel and $198 quote" />
+    </div>
+    <div id="s07-end" class="clip" data-start="9.0" data-duration="3.0" data-track-index="1">
+      <div id="s07-lockup">
+        <div id="s07-mark">PITSTOP</div>
+        <div id="s07-name">PitStop</div>
+        <div id="s07-line">Human approval for AI browser agents</div>
+        <div id="s07-cta">Try the interactive demo</div>
+        <div id="s07-built">Built with Convex and Anchor Browser</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s07-name", { opacity: 0 }, { opacity: 1, duration: 0.22, ease: "expo.out" }, 9.05);
+    tl.fromTo("#s07-line", { opacity: 0 }, { opacity: 1, duration: 0.18 }, 9.35);
+    tl.fromTo("#s07-cta", { opacity: 0 }, { opacity: 1, duration: 0.18 }, 9.6);
+    tl.fromTo("#s07-built", { opacity: 0 }, { opacity: 1, duration: 0.18 }, 9.85);
+    window.__timelines["s07"] = tl;
+  </script>
+</template>

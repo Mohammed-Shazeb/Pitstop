@@ -1,0 +1,46 @@
+<template>
+  <style>
+    @font-face { font-family: "Instrument Sans"; src: url("assets/fonts/InstrumentSans.ttf"); }
+    @font-face { font-family: "Instrument Serif"; src: url("assets/fonts/InstrumentSerif-Regular.ttf"); }
+    @font-face { font-family: "IBM Plex Mono"; src: url("assets/fonts/IBMPlexMono-Medium.ttf"); }
+    #root { position: absolute; inset: 0; background: #F5F5F0; color: #141414; }
+    #s05-frame { position: absolute; inset: 0; overflow: hidden; }
+    #s05-cam { position: absolute; inset: 0; transform-origin: 72% 88%; }
+    #s05-shot { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: contain; }
+    #s05-receipt { position: absolute; left: 96px; top: 196px; width: 700px; background: #fff; border: 1px solid #DDDFD7; padding: 28px 32px; }
+    #s05-title { font-family: "Instrument Serif", serif; font-size: 48px; }
+    .s05-row { display: flex; justify-content: space-between; margin-top: 22px; font-size: 30px; }
+    .s05-row span:last-child { font-family: "IBM Plex Mono", monospace; }
+    #s05-total { margin-top: 28px; padding-top: 20px; border-top: 1px solid #DDDFD7; font-family: "IBM Plex Mono", monospace; font-size: 36px; }
+    #s05-compare { margin-top: 16px; font-size: 28px; color: #656760; }
+    #s05-save { margin-top: 8px; font-family: "IBM Plex Mono", monospace; font-size: 34px; color: #14804A; }
+    #s05-mode { position: absolute; right: 96px; top: 18px; font-family: "IBM Plex Mono", monospace; font-size: 28px; letter-spacing: 0.08em; background: #ECEDE7; border: 1px solid #DDDFD7; padding: 8px 12px; }
+  </style>
+  <div id="root" data-composition-id="s05" data-width="1920" data-height="1080">
+    <div id="s05-frame" class="clip" data-start="0" data-duration="15" data-track-index="0">
+      <div id="s05-cam">
+        <img id="s05-shot" src="assets/ui/06-results-198.png" alt="Sample recommendation, interactive simulation" />
+      </div>
+    </div>
+    <div id="s05-receipt" class="clip" data-start="0.3" data-duration="14.5" data-track-index="1" data-hold>
+      <div id="s05-inner">
+        <div id="s05-title">Recommended split</div>
+        <div id="s05-p" class="s05-row"><span>Paperline · 50 units · Thursday</span><span>$158</span></div>
+        <div id="s05-s" class="s05-row"><span>Stockroom · 50 units · Thursday</span><span>$40</span></div>
+        <div id="s05-total">100 units · Thursday · $198</div>
+        <div id="s05-compare">Single-supplier comparison · $310</div>
+        <div id="s05-save">$112 potential savings</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s05-cam", { scale: 1 }, { scale: 1, duration: 0.2 }, 0);
+    tl.fromTo("#s05-p", { opacity: 0 }, { opacity: 1, duration: 0.18 }, 0.7);
+    tl.fromTo("#s05-s", { opacity: 0 }, { opacity: 1, duration: 0.18 }, 1.5);
+    tl.fromTo("#s05-total", { opacity: 0 }, { opacity: 1, duration: 0.18 }, 2.6);
+    tl.fromTo("#s05-compare", { opacity: 0 }, { opacity: 1, duration: 0.18 }, 5.4);
+    tl.fromTo("#s05-save", { opacity: 0 }, { opacity: 1, duration: 0.18 }, 6.6);
+    window.__timelines["s05"] = tl;
+  </script>
+</template>

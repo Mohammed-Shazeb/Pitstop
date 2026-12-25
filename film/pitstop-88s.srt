@@ -1,0 +1,95 @@
+1
+00:00:00,300 --> 00:00:03,400
+Your customer needs a hundred units by Thursday.
+
+2
+00:00:03,400 --> 00:00:05,800
+Your usual supplier is out.
+
+3
+00:00:05,800 --> 00:00:08,700
+Someone has to check stock and compare shipping.
+
+4
+00:00:09,200 --> 00:00:12,400
+PitStop brings that work into one place.
+
+5
+00:00:12,400 --> 00:00:15,400
+Browser agents check suppliers in parallel.
+
+6
+00:00:15,400 --> 00:00:18,700
+You can see what they find and step in.
+
+7
+00:00:19,200 --> 00:00:22,400
+Northstar is cheaper, but it arrives Friday.
+
+8
+00:00:22,400 --> 00:00:25,200
+Stockroom can cover half the order.
+
+9
+00:00:25,200 --> 00:00:28,400
+Paperline’s Thursday delivery adds $118.
+
+10
+00:00:28,400 --> 00:00:30,800
+That’s $18 over your shipping limit.
+
+11
+00:00:31,200 --> 00:00:34,200
+That’s when PitStop asks for help.
+
+12
+00:00:34,200 --> 00:00:40,200
+Take the wheel and check the shipping option.
+
+13
+00:00:40,400 --> 00:00:43,700
+Choose where the delivery goes.
+
+14
+00:00:43,800 --> 00:00:47,900
+Then hand control back. You make the call inside the checkout.
+
+15
+00:00:48,200 --> 00:00:51,800
+Fifty units with Paperline and fifty with Stockroom.
+
+16
+00:00:51,800 --> 00:00:55,000
+All a hundred arrive Thursday.
+
+17
+00:00:55,000 --> 00:00:58,600
+The quote is $198.
+
+18
+00:00:58,600 --> 00:01:02,700
+That’s $112 below the single-supplier option.
+
+19
+00:01:03,200 --> 00:01:07,200
+Reject express, and the sample offers the $310 fallback.
+
+20
+00:01:07,200 --> 00:01:11,200
+A clear approval point, and a quote you can explain.
+
+21
+00:01:11,200 --> 00:01:15,700
+Before anyone spends money.
+
+22
+00:01:16,200 --> 00:01:19,600
+Let agents do the supplier checks.
+
+23
+00:01:19,600 --> 00:01:22,800
+Keep the spending decision with your team.
+
+24
+00:01:22,800 --> 00:01:27,600
+Try the interactive demo and make the call yourself.

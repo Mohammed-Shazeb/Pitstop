@@ -1,0 +1,47 @@
+<template>
+  <style>
+    @font-face { font-family: "Instrument Sans"; src: url("assets/fonts/InstrumentSans.ttf"); }
+    @font-face { font-family: "Instrument Serif"; src: url("assets/fonts/InstrumentSerif-Regular.ttf"); }
+    @font-face { font-family: "IBM Plex Mono"; src: url("assets/fonts/IBMPlexMono-Medium.ttf"); }
+    #root { position: absolute; inset: 0; background: #F5F5F0; color: #141414; font-family: "Instrument Sans", sans-serif; }
+    #s01-sheet { position: absolute; left: 192px; top: 96px; width: 1536px; height: 888px; background: #fff; border: 1px solid #DDDFD7; }
+    #s01-inner { padding: 72px 80px; }
+    #s01-kicker { font-family: "IBM Plex Mono", monospace; font-size: 28px; letter-spacing: 0.14em; color: #656760; }
+    #s01-units, #s01-due { font-family: "Instrument Serif", serif; font-size: 128px; line-height: 0.92; letter-spacing: -0.03em; }
+    #s01-due { color: #244BFF; margin-top: 8px; }
+    #s01-rule { margin-top: 40px; height: 1px; background: #DDDFD7; }
+    #s01-usual { margin-top: 36px; font-size: 34px; color: #656760; }
+    #s01-stock { margin-top: 8px; font-family: "IBM Plex Mono", monospace; font-size: 42px; color: #FF4D24; }
+    #s01-tabs { display: flex; gap: 18px; margin-top: 48px; }
+    .s01-tab { min-width: 300px; padding: 20px 24px; border: 1px solid #C7CAC0; background: #FAFAF7; font-size: 30px; }
+  </style>
+  <div id="root" data-composition-id="s01" data-width="1920" data-height="1080">
+    <div id="s01-sheet" class="clip" data-start="0" data-duration="9" data-track-index="0">
+      <div id="s01-inner">
+        <div id="s01-kicker">ORDER SHEET</div>
+        <div id="s01-units">100 units</div>
+        <div id="s01-due">Due Thursday</div>
+        <div id="s01-rule"></div>
+        <div id="s01-usual">Usual supplier</div>
+        <div id="s01-stock">Out of stock</div>
+        <div id="s01-tabs">
+          <div id="s01-tab-n" class="s01-tab">Northstar</div>
+          <div id="s01-tab-p" class="s01-tab">Paperline</div>
+          <div id="s01-tab-s" class="s01-tab">Stockroom</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s01-units", { opacity: 0 }, { opacity: 1, duration: 0.22, ease: "expo.out" }, 0.12);
+    tl.fromTo("#s01-due", { opacity: 0 }, { opacity: 1, duration: 0.22, ease: "expo.out" }, 0.48);
+    tl.fromTo("#s01-usual", { opacity: 0 }, { opacity: 1, duration: 0.18 }, 2.0);
+    tl.fromTo("#s01-stock", { opacity: 0 }, { opacity: 1, duration: 0.18 }, 2.45);
+    tl.fromTo("#s01-tab-n", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.28, ease: "power3.out" }, 4.15);
+    tl.fromTo("#s01-tab-p", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.28, ease: "power3.out" }, 4.5);
+    tl.fromTo("#s01-tab-s", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.28, ease: "power3.out" }, 4.85);
+    tl.to("#s01-tabs", { y: -8, duration: 0.4, ease: "power2.inOut" }, 8.4);
+    window.__timelines["s01"] = tl;
+  </script>
+</template>

@@ -1,0 +1,196 @@
+{
+  "parallelMeta": [
+    {
+      "idx": 0,
+      "fn": "p-000.jpg",
+      "sec": "0.48",
+      "hasAlert": false
+    },
+    {
+      "idx": 1,
+      "fn": "p-001.jpg",
+      "sec": "0.87",
+      "hasAlert": false
+    },
+    {
+      "idx": 2,
+      "fn": "p-002.jpg",
+      "sec": "1.27",
+      "hasAlert": false
+    },
+    {
+      "idx": 3,
+      "fn": "p-003.jpg",
+      "sec": "1.66",
+      "hasAlert": false
+    },
+    {
+      "idx": 4,
+      "fn": "p-004.jpg",
+      "sec": "2.14",
+      "hasAlert": false
+    },
+    {
+      "idx": 5,
+      "fn": "p-005.jpg",
+      "sec": "2.56",
+      "hasAlert": false
+    },
+    {
+      "idx": 6,
+      "fn": "p-006.jpg",
+      "sec": "2.97",
+      "hasAlert": false
+    },
+    {
+      "idx": 7,
+      "fn": "p-007.jpg",
+      "sec": "3.38",
+      "hasAlert": false
+    },
+    {
+      "idx": 8,
+      "fn": "p-008.jpg",
+      "sec": "3.77",
+      "hasAlert": false
+    },
+    {
+      "idx": 9,
+      "fn": "p-009.jpg",
+      "sec": "4.17",
+      "hasAlert": false
+    },
+    {
+      "idx": 10,
+      "fn": "p-010.jpg",
+      "sec": "4.56",
+      "hasAlert": false
+    },
+    {
+      "idx": 11,
+      "fn": "p-011.jpg",
+      "sec": "4.97",
+      "hasAlert": false
+    },
+    {
+      "idx": 12,
+      "fn": "p-012.jpg",
+      "sec": "5.37",
+      "hasAlert": false
+    },
+    {
+      "idx": 13,
+      "fn": "p-013.jpg",
+      "sec": "5.76",
+      "hasAlert": false
+    },
+    {
+      "idx": 14,
+      "fn": "p-014.jpg",
+      "sec": "6.16",
+      "hasAlert": false
+    },
+    {
+      "idx": 15,
+      "fn": "p-015.jpg",
+      "sec": "6.56",
+      "hasAlert": false
+    },
+    {
+      "idx": 16,
+      "fn": "p-016.jpg",
+      "sec": "6.96",
+      "hasAlert": false
+    },
+    {
+      "idx": 17,
+      "fn": "p-017.jpg",
+      "sec": "7.35",
+      "hasAlert": false
+    },
+    {
+      "idx": 18,
+      "fn": "p-018.jpg",
+      "sec": "7.76",
+      "hasAlert": false
+    },
+    {
+      "idx": 19,
+      "fn": "p-019.jpg",
+      "sec": "8.16",
+      "hasAlert": false
+    },
+    {
+      "idx": 20,
+      "fn": "p-020.jpg",
+      "sec": "8.55",
+      "hasAlert": false
+    },
+    {
+      "idx": 21,
+      "fn": "p-021.jpg",
+      "sec": "8.94",
+      "hasAlert": false
+    },
+    {
+      "idx": 22,
+      "fn": "p-022.jpg",
+      "sec": "9.34",
+      "hasAlert": false
+    },
+    {
+      "idx": 23,
+      "fn": "p-023.jpg",
+      "sec": "9.74",
+      "hasAlert": false
+    },
+    {
+      "idx": 24,
+      "fn": "p-024.jpg",
+      "sec": "10.15",
+      "hasAlert": false
+    },
+    {
+      "idx": 25,
+      "fn": "p-025.jpg",
+      "sec": "10.56",
+      "hasAlert": false
+    },
+    {
+      "idx": 26,
+      "fn": "p-026.jpg",
+      "sec": "11.30",
+      "hasAlert": true
+    }
+  ],
+  "takeBox": {
+    "x": 1301.984375,
+    "y": 437.5,
+    "width": 152,
+    "height": 36
+  },
+  "rejectBox": {
+    "x": 1461.984375,
+    "y": 437.5,
+    "width": 152,
+    "height": 36
+  },
+  "stdBox": {
+    "x": 339,
+    "y": 628.984375,
+    "width": 246.828125,
+    "height": 14.65625
+  },
+  "expBox": {
+    "x": 339,
+    "y": 573,
+    "width": 143.8125,
+    "height": 14.65625
+  },
+  "confirmBox": {
+    "x": 1215.65625,
+    "y": 677.125,
+    "width": 403.34375,
+    "height": 39.5
+  }
+}

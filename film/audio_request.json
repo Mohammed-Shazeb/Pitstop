@@ -1,0 +1,40 @@
+{
+  "provider": "heygen",
+  "lang": "en",
+  "speed": 0.96,
+  "style": "Calm authority, close-mic, conversational. Read prices carefully. Leave a little air before the fee request and the final comparison.",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Your customer needs a hundred units by Thursday. Your usual supplier is out. Now someone has to check stock, compare shipping, and make a decision before the cutoff."
+    },
+    {
+      "id": "02",
+      "text": "PitStop brings that work into one place. Browser agents check suppliers in parallel. You can see what they find and step in when a decision needs you."
+    },
+    {
+      "id": "03",
+      "text": "Northstar is cheaper, but it arrives Friday. Stockroom can cover half the order. Paperline has the other half, but Thursday delivery adds a hundred and eighteen dollars. That's eighteen over your shipping limit."
+    },
+    {
+      "id": "04",
+      "text": "That's when PitStop asks for help. Take the wheel, check the shipping option, and choose where the delivery goes. Then hand control back. You make the call where it matters, inside the checkout."
+    },
+    {
+      "id": "05",
+      "text": "The recommended split puts fifty units with Paperline and fifty with Stockroom. All a hundred arrive Thursday. The quote is a hundred and ninety-eight dollars, a hundred and twelve below the single-supplier option."
+    },
+    {
+      "id": "06",
+      "text": "If you reject express shipping, the sample offers the three-hundred-and-ten-dollar fallback. For a small team, that means fewer supplier tabs to chase, a clear approval point, and a quote you can explain before anyone spends money."
+    },
+    {
+      "id": "07",
+      "text": "PitStop. Let agents do the supplier checks. Keep the spending decision with your team. Try the interactive demo and make the call yourself."
+    }
+  ],
+  "bgm": {
+    "mode": "retrieve",
+    "query": "precise restrained product film pulse, sparse opening, warm resolution, instrumental, no vocals"
+  }
+}

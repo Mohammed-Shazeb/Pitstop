@@ -1,0 +1,28 @@
+{
+  "name": "pitstop-explainer",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "capture": "node scripts/capture.mjs",
+    "preview": "remotion studio src/index.ts",
+    "still": "remotion still src/index.ts PitStopFilm out/poster.png --frame=780",
+    "stills": "node scripts/render-stills.mjs",
+    "captions": "node scripts/write-captions.mjs",
+    "render": "remotion render src/index.ts PitStopFilm out/pitstop-explainer-picture.mp4 --codec=h264 --crf=18",
+    "render:clean": "remotion render src/index.ts PitStopFilmClean out/pitstop-explainer-clean-picture.mp4 --codec=h264 --crf=18",
+    "render:captions": "remotion render src/index.ts PitStopFilm out/pitstop-explainer-captions-picture.mp4 --codec=h264 --crf=18"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@remotion/bundler": "4.0.551",
+    "@remotion/renderer": "4.0.551",
+    "@types/react": "19.3.4",
+    "typescript": "7.1.2"
+  }
+}

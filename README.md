@@ -8,9 +8,21 @@ Print-shop rescue buying usually means either blind automation or a full restart
 
 Public judges can run a **simulated, Convex-persisted** mission with zero Anchor credits. Paid Anchor Browser runs stay locked until an operator invitation, `PITSTOP_LIVE_ENABLED`, and a passed smoke gate.
 
-## Demo video
+## Screenshots
 
-Placeholder: **PitStop — The $118 Decision (1:28)**. After upload, replace this line with the public video URL. Local render path: `film-118/out/pitstop-the-118-decision.mp4` (ignored by Git; upload separately).
+| Mission launcher | Parallel 3-agent board |
+| --- | --- |
+| ![PitStop mission launcher](./docs/screenshots/01-launcher.jpg) | ![Three supplier agents running in parallel](./docs/screenshots/02-parallel-board.jpg) |
+
+| `$118` policy alert (`+$18` over `$100` rule) | Take the wheel checkout |
+| --- | --- |
+| ![Paperline paused at $118 express shipping alert](./docs/screenshots/03-alert-118.jpg) | ![Live takeover inside Paperline checkout](./docs/screenshots/04-takeover.jpg) |
+
+| Optimal `$198` split (`$112` potential savings) | Reject express → `$310` fallback |
+| --- | --- |
+| ![Recommended $198 split order receipt](./docs/screenshots/05-receipt-198.jpg) | ![Fallback $310 single-supplier plan](./docs/screenshots/06-reject-310.jpg) |
+
+*All screenshots show the running local interactive simulation (`INTERACTIVE SIMULATION`).*
 
 ## Architecture
 

@@ -16,7 +16,11 @@ coverage
 *.tsbuildinfo
 .DS_Store
 
-# Film and render artifacts
+# Film and render artifacts (keep code-only repo on GitHub)
+explainer/
+film/
+film-118/
+film-v2/
 **/*.mp4
 **/*.wav
 **/*.mp3

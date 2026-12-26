@@ -13,6 +13,8 @@ Public judges can run a **simulated, Convex-persisted** mission with zero Anchor
 
 ## Screenshots
 
+Captured from the public Vercel app (`SIMULATED · PERSISTED IN CONVEX` · `CONVEX REALTIME`).
+
 | Mission launcher | Parallel 3-agent board |
 | --- | --- |
 | ![PitStop mission launcher](./docs/screenshots/01-launcher.jpg) | ![Three supplier agents running in parallel](./docs/screenshots/02-parallel-board.jpg) |
@@ -21,11 +23,9 @@ Public judges can run a **simulated, Convex-persisted** mission with zero Anchor
 | --- | --- |
 | ![Paperline paused at $118 express shipping alert](./docs/screenshots/03-alert-118.jpg) | ![Live takeover inside Paperline checkout](./docs/screenshots/04-takeover.jpg) |
 
-| Optimal `$198` split (`$112` potential savings) | Reject express → `$310` fallback |
+| Optimal `$198` split (`$112` / 36.1% savings) | Reject express → `$310` fallback |
 | --- | --- |
 | ![Recommended $198 split order receipt](./docs/screenshots/05-receipt-198.jpg) | ![Fallback $310 single-supplier plan](./docs/screenshots/06-reject-310.jpg) |
-
-*All screenshots show the running local interactive simulation (`INTERACTIVE SIMULATION`).*
 
 ## Architecture
 
@@ -97,7 +97,7 @@ npm run build
 npm run test:preview
 ```
 
-Latest local verification for this closeout is recorded in `docs/QA.md`. Until `npx convex dev` syncs `demo:health`, the dashboard labels itself `LOCAL FALLBACK`.
+Latest local verification is in `docs/QA.md`. Production at https://pitstop-two-gilt.vercel.app labels itself `CONVEX REALTIME` after connect. The first paint can briefly show `LOCAL FALLBACK` until the Convex websocket is up.
 
 ## Live vs simulated
 
